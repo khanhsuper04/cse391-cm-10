@@ -1,4 +1,4 @@
-/* index.css — CampusMart P09 — copy từ style.css P05 */
+/* index.css — CampusMart P10 */
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -42,12 +42,56 @@ body {
   margin-bottom: 1.5rem;
 }
 
+/* FILTER BAR */
+.cm-filter-bar {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cm-filter-bar label { font-weight: 500; display: flex; align-items: center; gap: 0.5rem; }
+.cm-filter-bar select,
+.cm-filter-bar input[type="search"] {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.cm-filter-bar input[type="search"] { min-width: 200px; }
+
+/* TOOLBAR */
+.cm-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.cm-toolbar p { font-size: 0.95rem; color: #444; }
+.cm-toolbar button,
+button[data-testid="cm-sort-price"] {
+  padding: 0.4rem 1rem;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+.cm-toolbar button:hover,
+button[data-testid="cm-sort-price"]:hover { background: #2e2e50; }
+
 /* GRID */
 .cm-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 1rem;
-  margin-top: 1rem;
+  margin-top: 0.5rem;
 }
 
 /* CARD */

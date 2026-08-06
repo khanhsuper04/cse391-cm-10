@@ -1,8 +1,8 @@
-// ProductGrid.jsx — CampusMart P09
-import { products } from '../data.js'
+// ProductGrid.jsx — CampusMart P10
+// Nhận products qua props (derived data từ App)
 import ProductCard from './ProductCard.jsx'
 
-export default function ProductGrid() {
+export default function ProductGrid({ products }) {
   return (
     <section id="products">
       <h2>San pham</h2>
